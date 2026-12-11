@@ -90,6 +90,7 @@ mediaGallery:
   - link: https://github.com/openpracticelibrary/opl-media/blob/master/MBPM.JPG?raw=true
   - link: https://github.com/openpracticelibrary/opl-media/blob/master/MBPM3.jpg?raw=true
   - link: https://github.com/openpracticelibrary/opl-media/blob/master/MBPM5.png?raw=true
+  - link: https://youtu.be/cZM4R6Y_zNw
 resources:
   - link: https://www.slideshare.net/KarenMartinGroup/metrics-based-process-mapping
     linkType: web
@@ -104,9 +105,6 @@ resources:
   - link: https://www.youtube.com/watch?v=D43Ou4sDU5s
     linkType: video
     description: MBPM Excel tool demo
-  - linkType: web
-    link: https://youtu.be/cZM4R6Y_zNw
-    description: Youtube vide of how MBPM done with limited time
 participants:
   - Facilitator
   - "Domain experts: BA"
