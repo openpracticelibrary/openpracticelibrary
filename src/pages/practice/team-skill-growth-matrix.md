@@ -100,7 +100,7 @@ howTo: >-
   **Example Matrix:**
 
 
-  ![](/images/team_skill_growth_matrix.jpg)
+  ![]()
 
 
   *Facilitator Insight:* In this scenario, Charlie is an ideal candidate to pair with Bob on Git and OpenShift, while Alice can lead efforts around Unit Testing.
