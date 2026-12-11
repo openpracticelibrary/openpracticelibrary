@@ -14,7 +14,7 @@ whatIs: The Team Skill Growth Matrix is a living, visual artifact that maps
   for a successful transformation (e.g., GitOps, OpenShift, TDD, ArgoCD). Using
   a self-assessment scale from 1 (Novice) to 10 (Expert/Teacher), the matrix is
   filled out at the beginning, middle, and end of an engagement to baseline
-  current capabilities, guide facilitation efforts, and visualize team growth
+  current capabilities, guide facilitation efforts, and visualise team growth
   over time.
 whyDo: >-
   When teams undergo significant technical or cultural changes, the learning
