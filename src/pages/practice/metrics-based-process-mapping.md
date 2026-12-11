@@ -1,6 +1,7 @@
 ---
 templateKey: practice-page
 title: Metrics Based Process Mapping (MBPM)
+subtitle: Map your process in detail and collect key baseline metrics
 date: 2020-08-03T18:28:36.558Z
 authors:
   - prakritiverma
@@ -103,8 +104,9 @@ resources:
   - link: https://www.youtube.com/watch?v=D43Ou4sDU5s
     linkType: video
     description: MBPM Excel tool demo
-people: 2+
-difficulty: easy
+  - linkType: web
+    link: https://youtu.be/cZM4R6Y_zNw
+    description: Youtube vide of how MBPM done with limited time
 participants:
   - Facilitator
   - "Domain experts: BA"
@@ -112,8 +114,9 @@ participants:
   - implementers
 jumbotron: /images/mbpm-delta-air4-cluster-vm-provisioning.png
 area: discovery-loop-why
+people: 2+
 time: 2+ hours
 perspectives: []
-subtitle: Map your process in detail and collect key baseline metrics
+difficulty: moderate
 jumbotronAlt: Example photo of a facilitated MBPM run
 ---
