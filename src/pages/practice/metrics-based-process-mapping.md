@@ -105,6 +105,9 @@ resources:
   - link: https://www.youtube.com/watch?v=D43Ou4sDU5s
     linkType: video
     description: MBPM Excel tool demo
+  - link: https://youtu.be/cZM4R6Y_zNw
+    linkType: video
+    description: Modified MBPM with Lakshmi Balasubramanian & John Kyrus
 participants:
   - Facilitator
   - "Domain experts: BA"
