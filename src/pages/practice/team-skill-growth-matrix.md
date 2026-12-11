@@ -8,7 +8,7 @@ authors:
 tags:
   - culture
 mobiusTag: foundation
-icon: /images/team_skill_growth_matrix.jpg
+icon: /images/team_skill_growth_matrix.png
 whatIs: The Team Skill Growth Matrix is a living, visual artifact that maps
   individual team members against the technical and procedural skills required
   for a successful transformation (e.g., GitOps, OpenShift, TDD, ArgoCD). Using
