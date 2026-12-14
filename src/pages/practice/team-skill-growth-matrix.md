@@ -129,7 +129,8 @@ howTo: >-
   * **Psychological Safety is Non-Negotiable:** If management uses this matrix for performance reviews, compensation, or reprimands, the practice will instantly fail. Team members will artificially inflate their scores. Keep this artifact within the team's trusted circle.
 
   * **The Dunning-Kruger Effect:** Occasionally, beginners may rate themselves as 8s or 9s because they don't yet know what they don't know. Don't correct them publicly. Allow the actual work to humble them gently, and they will likely adjust their score down naturally during the mid-point check-in.
-mediaGallery: []
+mediaGallery:
+  - link: https://raw.githubusercontent.com/openpracticelibrary/opl-media/refs/heads/master/images/team_skill_growth_matrix.png
 difficulty: easy
 participants:
   - Facilitator - To guide the exercise and ensure psychological safety. The
