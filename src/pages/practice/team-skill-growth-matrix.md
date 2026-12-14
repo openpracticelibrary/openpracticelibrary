@@ -97,10 +97,6 @@ howTo: >-
   * Ask each team member to self-assess and place their number in the grid. 
 
 
-  **Example Matrix:**
-
-
-  *Facilitator Insight:* In this scenario, Charlie is an ideal candidate to pair with Bob on Git and OpenShift, while Alice can lead efforts around Unit Testing.
 
 
   ### 3. The Mid-point Check-in (Middle of Engagement)
@@ -129,6 +125,11 @@ howTo: >-
   * **Psychological Safety is Non-Negotiable:** If management uses this matrix for performance reviews, compensation, or reprimands, the practice will instantly fail. Team members will artificially inflate their scores. Keep this artifact within the team's trusted circle.
 
   * **The Dunning-Kruger Effect:** Occasionally, beginners may rate themselves as 8s or 9s because they don't yet know what they don't know. Don't correct them publicly. Allow the actual work to humble them gently, and they will likely adjust their score down naturally during the mid-point check-in.
+
+
+  **Example Matrix:**\
+
+  *Facilitator Insight:* In this scenario, Charlie is an ideal candidate to pair with Bob on Git and OpenShift, while Alice can lead efforts around Unit Testing.
 mediaGallery:
   - link: https://raw.githubusercontent.com/openpracticelibrary/opl-media/refs/heads/master/images/team_skill_growth_matrix.png
 difficulty: easy
